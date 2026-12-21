@@ -1,4 +1,4 @@
-2. ده الـREADME النهائية با
+
 
 A Power BI report built on a restaurant's income statement, to answer the question the owner could not answer from his own books: **where does the profit go, and what would happen if operating expenses came down?**
 
