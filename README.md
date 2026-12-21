@@ -1,4 +1,4 @@
-
+# Restaurant Financial Performance Analysis
 
 A Power BI report built on a restaurant's income statement, to answer the question the owner could not answer from his own books: **where does the profit go, and what would happen if operating expenses came down?**
 
@@ -37,3 +37,8 @@ The expense chart shows the **largest** expense categories, not every ledger lin
 ## Built with
 
 Power BI, DAX measures for the income-statement steps and margins, a What-If parameter table, and a custom theme.
+
+## Files
+
+- `تحليل مالى لمطعم.pbix` — the full report, opens in Power BI Desktop
+- `IMG-20260926-WA0020(2).jpg`, `WA0021`, `WA0022` — page screenshots
